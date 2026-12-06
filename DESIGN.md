@@ -7,7 +7,7 @@ This replaces the previous design system. It ports to the app the 2026 restyle o
 - `app/Views/frontend/partials/pk-book-card.php`: the book card, element by element
 - `app/Views/frontend/book-detail.php`: the book page
 - `app/Views/frontend/home-sections/hero.php`: the home hero
-- The original mockup: `Restyling home e catalogo Pinakes.zip` (`Pinakes Restyling.dc.html`), in Fabio's Downloads
+- The original mockup: `Restyling home e catalogo Pinakes.zip` (`Pinakora Restyling.dc.html`), in Fabio's Downloads
 
 Two rules sit above everything else:
 
