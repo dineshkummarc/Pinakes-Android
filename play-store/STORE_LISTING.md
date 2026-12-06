@@ -4,7 +4,7 @@ Package: `com.pinakes.app` · versionName 1.3.3 · versionCode 9
 
 ## App name (max 30 chars)
 ```
-Pinakes — Library
+Pinakora — Library
 ```
 (Alt: `Pinakes` if you prefer just the brand.)
 
@@ -24,7 +24,7 @@ Sfoglia il catalogo della tua biblioteca, prendi in prestito e gestisci i presti
 
 **English**
 ```
-Pinakes is the mobile companion for the Pinakora library management system.
+Pinakora is the mobile companion for the Pinakora library management system.
 Connect the app to your library's Pinakora server (or your own self-hosted
 instance) and manage everything from your phone.
 
@@ -41,17 +41,17 @@ FEATURES
 • Available in English, Italian, German and French.
 
 PRIVATE BY DESIGN
-Pinakes is self-hosted. The app talks only to the server you configure — your
+Pinakora is self-hosted. The app talks only to the server you configure — your
 library's instance or your own. There is no central tracking backend, no ads,
 and no advertising identifiers. The app requests only network access.
 
-Pinakes is open source. To use the app you need access to a Pinakora server
+Pinakora is open source. To use the app you need access to a Pinakora server
 (https://github.com/fabiodalez-dev/Pinakes).
 ```
 
 **Italiano**
 ```
-Pinakes è l'app companion per il sistema di gestione bibliotecaria Pinakes.
+Pinakora è l'app companion per il sistema di gestione bibliotecaria Pinakes.
 Collega l'app al server Pinakora della tua biblioteca (o alla tua istanza
 self-hosted) e gestisci tutto dal telefono.
 
@@ -67,12 +67,12 @@ FUNZIONI
 • Disponibile in italiano, inglese, tedesco e francese.
 
 PRIVATO PER SCELTA
-Pinakes è self-hosted. L'app comunica solo con il server che configuri —
+Pinakora è self-hosted. L'app comunica solo con il server che configuri —
 l'istanza della tua biblioteca o la tua. Nessun backend di tracciamento
 centrale, nessuna pubblicità, nessun identificatore pubblicitario. L'app
 richiede solo l'accesso alla rete.
 
-Pinakes è open source. Per usare l'app serve l'accesso a un server Pinakes
+Pinakora è open source. Per usare l'app serve l'accesso a un server Pinakes
 (https://github.com/fabiodalez-dev/Pinakes).
 ```
 

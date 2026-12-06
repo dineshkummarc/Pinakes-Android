@@ -2,8 +2,8 @@
 
 _Last updated: 2026-07-31_
 
-Pinakes ("the app") is an open-source client for the Pinakora library
-management system. The app connects to a **Pinakes server that you or your
+Pinakora ("the app") is an open-source client for the Pinakora library
+management system. The app connects to a **Pinakora server that you or your
 library operate** ("your instance"). Pinakora is self-hosted: the app has no
 central backend operated by the developer, and your catalogue, account and
 activity live on **your instance**, not on any server controlled by the
@@ -81,4 +81,4 @@ version. Material changes will be noted in the app's release notes.
 For privacy questions about the app itself: **info@fabiodalez.it**
 
 For questions about your account or library data, contact the operator of the
-Pinakes instance you connect to.
+Pinakora instance you connect to.

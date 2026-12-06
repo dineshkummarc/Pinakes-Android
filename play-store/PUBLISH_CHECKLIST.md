@@ -30,7 +30,7 @@ D5:29:E0:E0:9F:C8:B0:3C:BC:67:25:FB:ED:3A:FD:3C:8E:52:9B:C1:38:78:2C:0A:BF:41:31
       (Not required for older/organisation accounts.)
 
 ## 2. Create the app
-- [ ] Create app → name "Pinakes — Library", language, **app (not game)**,
+- [ ] Create app → name "Pinakora — Library", language, **app (not game)**,
       **free**.
 - [ ] App category: **Books & Reference**.
 
@@ -60,7 +60,7 @@ D5:29:E0:E0:9F:C8:B0:3C:BC:67:25:FB:ED:3A:FD:3C:8E:52:9B:C1:38:78:2C:0A:BF:41:31
 - [ ] **Government / financial / health** — No.
 
 ## 6. ⚠️ App access — the one that gets library apps rejected
-Pinakes needs a login **to a server**, so Google's reviewers cannot test it
+Pinakora needs a login **to a server**, so Google's reviewers cannot test it
 without one. In **App content → App access**, you MUST provide:
 - [ ] A reachable **demo Pinakora instance URL** (public, HTTPS).
 - [ ] A **demo account** (username + password) with sample catalogue data.
