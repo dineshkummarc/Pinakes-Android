@@ -1,4 +1,4 @@
-# Standalone articles (Pinakes #412)
+# Standalone articles (Pinakora #412)
 
 The Emeroteca section now offers **Articles** when `GET /api/v1/periodicals/health`
 returns `data.capabilities.standalone_articles = true`. Older servers omit this
