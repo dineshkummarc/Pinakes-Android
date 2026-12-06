@@ -1,4 +1,4 @@
-# Privacy Policy — Pinakes Android
+# Privacy Policy — Pinakora Android
 
 _Technical privacy description updated: 2026-09-09. The publisher has confirmed
 the controller and contact below. Retention details and the remaining release
@@ -25,7 +25,7 @@ when you log out or disconnect from the instance.
 
 ## What the app sends, and to whom
 
-For library services, the app communicates with the Pinakes instance you configure. It
+For library services, the app communicates with the Pinakora instance you configure. It
 sends your email and password (over HTTPS) at login, and your bearer token on
 subsequent requests, to authenticate and to perform the actions you initiate
 (search, loans/reservations, wishlist, profile edits, contact messages). It also
@@ -57,7 +57,7 @@ its data handling must be included in the deployment's privacy review.
 
 ## Data controller
 
-The publisher and controller for this Pinakes Android distribution and its app
+The publisher and controller for this Pinakora Android distribution and its app
 diagnostics is **D'Alessandro Fabio Gaetano**, reachable at
 **[info@fabiodalez.it](mailto:info@fabiodalez.it)**. This is also the contact for
 the reference library at **https://biblioteca.fabiodalez.it**.
