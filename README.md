@@ -1,6 +1,6 @@
 # Pinakes Android
 
-Native Android client for a [Pinakes](https://github.com/fabiodalez-dev/Pinakes)
+Native Android client for a [Pinakes](https://github.com/dineshkummarc/Pinakes-Library)
 library instance. Browse the catalog, check real availability, borrow and reserve
 books, read ebooks and listen to audiobooks, and manage your loans, all from your
 phone. Optional Archives, Desiderata and analytic articles are available when the
@@ -15,7 +15,7 @@ server advertises their APIs. The five bottom navigation destinations are retain
 
 ## ⬇ Download
 
-**[Get the latest debug APK](https://github.com/fabiodalez-dev/Pinakes-Android/releases/latest)** from the Releases page (`pinakes-android-v<version>-debug.apk`), then install it on your phone (enable *install from unknown sources*) or `adb install -r <file>.apk`. Point it at your Pinakes instance URL on first launch.
+**[Get the latest debug APK](https://github.com/dineshkummarc/Pinakes-Android/releases/latest)** from the Releases page (`pinakes-android-v<version>-debug.apk`), then install it on your phone (enable *install from unknown sources*) or `adb install -r <file>.apk`. Point it at your Pinakes instance URL on first launch.
 
 > These are **debug-signed** builds for direct sideloading, not Play Store releases. Each release bumps `versionCode`, so a newer APK installs over the previous one in place.
 
@@ -25,7 +25,7 @@ Pinakes Android 1.14.0 follows Pinakes 0.9.4 (Mobile API 1.12.0). A loan ready f
 
 ## What's New
 
-The complete history is on the [Releases page](https://github.com/fabiodalez-dev/Pinakes-Android/releases).
+The complete history is on the [Releases page](https://github.com/dineshkummarc/Pinakes-Android/releases).
 
 ### v1.13.0
 
@@ -233,7 +233,7 @@ admin enables it once:
    refused with *"mobile app access is disabled on this library"*).
 
 `/api/v1/health` and the interactive docs at `/api/v1/docs` are always reachable.
-See the [Mobile API documentation](https://fabiodalez-dev.github.io/Pinakes/#/admin/mobile-api).
+See the [Mobile API documentation](https://dineshkummarc.github.io/Pinakes-Library/#/admin/mobile-api).
 
 ### Book Club (optional plugin)
 
@@ -266,7 +266,7 @@ browsing experience.
 ## Architecture
 
 ```
-app/src/main/java/com/pinakes/app/
+app/src/main/java/com/Pinakes-Library/app/
 ├── data/
 │   ├── model/        kotlinx.serialization models (mirror the live /api/v1 JSON)
 │   ├── network/      PinakesApi (Retrofit) + interceptors
