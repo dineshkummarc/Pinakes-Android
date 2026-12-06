@@ -1,5 +1,5 @@
 # =====================================================================
-# Pinakes Android — R8 / ProGuard keep rules
+# Pinakora Android — R8 / ProGuard keep rules
 # Used when isMinifyEnabled = true (release builds).
 # =====================================================================
 
