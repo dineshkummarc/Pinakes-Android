@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Live end-to-end smoke test of the Pinakes 0.9.0 staff areas (Mobile API 1.10.0): the real app on
-# an emulator against a real Pinakes instance, driven like a librarian.
+# Live end-to-end smoke test of the Pinakora 0.9.0 staff areas (Mobile API 1.10.0): the real app on
+# an emulator against a real Pinakora instance, driven like a librarian.
 #
 #   PINAKES_E2E_URL=http://10.0.2.2:8081 PINAKES_E2E_EMAIL=<admin> PINAKES_E2E_PASSWORD=... \
 #   PINAKES_E2E_DB_NAME=... PINAKES_E2E_DB_USER=... PINAKES_E2E_DB_PASSWORD=... PINAKES_E2E_DB_SOCKET=... \

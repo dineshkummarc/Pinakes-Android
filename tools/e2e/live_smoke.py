@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Live end-to-end smoke test: the real app on an emulator against a real Pinakes instance.
+"""Live end-to-end smoke test: the real app on an emulator against a real Pinakora instance.
 
 Drives the installed debug app with adb/uiautomator (``ui.py``) like a user, checks the
 server state through the Mobile API after every step, and removes what it created.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Live end-to-end smoke test of the Pinakes 0.9.0 staff areas (Mobile API 1.10.0).
+"""Live end-to-end smoke test of the Pinakora 0.9.0 staff areas (Mobile API 1.10.0).
 
-The real app on an emulator against a real Pinakes instance, driven like a librarian with
+The real app on an emulator against a real Pinakora instance, driven like a librarian with
 adb/uiautomator (``ui.py``). Every action under test is a tap or typed text in the app; the
 Mobile API and the database are used only to prepare fixtures (a book with copies, a reader,
 an overdue loan, module switches), to verify the server state after each step and to clean up.
@@ -302,7 +302,7 @@ DAILY_FINE_CENTS = 50
 
 
 def php_hash(password):
-    """bcrypt hash as Pinakes stores it (password_hash); the password goes through stdin."""
+    """bcrypt hash as Pinakora stores it (password_hash); the password goes through stdin."""
     res = subprocess.run(["php", "-r", "echo password_hash(trim(fgets(STDIN)), PASSWORD_DEFAULT);"],
                          input=password + "\n", capture_output=True, text=True, check=True)
     return res.stdout.strip()

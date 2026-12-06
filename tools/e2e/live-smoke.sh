@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Live end-to-end smoke test of the Android app against a real Pinakes instance.
+# Live end-to-end smoke test of the Android app against a real Pinakora instance.
 #
 #   PINAKES_E2E_URL=http://10.0.2.2:8081 PINAKES_E2E_EMAIL=... PINAKES_E2E_PASSWORD=... \
 #   ANDROID_SERIAL=emulator-5554 tools/e2e/live-smoke.sh [--install]
