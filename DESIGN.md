@@ -1,6 +1,6 @@
 # Pinakora Android — Design system (2026)
 
-This replaces the previous design system. It ports to the app the 2026 restyle of the Pinakora web frontend (branch `design/restyling-2026` of `fabiodalez-dev/Pinakes`). The web is the reference: when this file and the web disagree, look at the web. Source files on the web side:
+This replaces the previous design system. It ports to the app the 2026 restyle of the Pinakora web frontend (branch `design/restyling-2026` of `dineshkummarc/Pinakes`). The web is the reference: when this file and the web disagree, look at the web. Source files on the web side:
 
 - `public/assets/pinakes-2026.css`: every token and component below, as CSS
 - `public/assets/pinakes-2026.js`: cover-tone sampling, wishlist hearts, grid/list toggle
