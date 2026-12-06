@@ -21,7 +21,7 @@ server advertises their APIs. The five bottom navigation destinations are retain
 
 ## What's New in v1.14.0
 
-Pinakes Android 1.14.0 follows Pinakora 0.9.4 (Mobile API 1.12.0). A loan ready for pickup shows the last day to collect it, the same day the loan desk shows, moved past the branch closures by the server. The offline cache keeps the server calendar of every loan, so a loan opened without a connection shows the same dates and state as online. On older servers the row keeps showing the return day, as in 1.13.0.
+Pinakora Android 1.14.0 follows Pinakora 0.9.4 (Mobile API 1.12.0). A loan ready for pickup shows the last day to collect it, the same day the loan desk shows, moved past the branch closures by the server. The offline cache keeps the server calendar of every loan, so a loan opened without a connection shows the same dates and state as online. On older servers the row keeps showing the return day, as in 1.13.0.
 
 ## What's New
 
