@@ -64,7 +64,7 @@ data class StaffBookForm(
     val coverUrl: String = "",
     /** Create only: author biography from the scraper (`scraped.author_bio`). */
     val authorBio: String = "",
-    /** Pinakes 0.9.0: supplier and RDA types, sent only while their module is on. */
+    /** Pinakora 0.9.0: supplier and RDA types, sent only while their module is on. */
     val cataloguing: BookCataloguing = BookCataloguing(),
 ) {
     /** Every field that currently blocks saving. [isEdit] skips create-only checks. */

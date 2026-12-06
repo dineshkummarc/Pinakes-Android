@@ -4,7 +4,7 @@ import com.pinakes.app.data.model.HealthFeatures
 import kotlinx.serialization.Serializable
 
 /**
- * Pinakes 0.9.0 modules and their staff areas (Mobile API 1.10.0), as `/health` grants them.
+ * Pinakora 0.9.0 modules and their staff areas (Mobile API 1.10.0), as `/health` grants them.
  * Every flag already includes the app-access gate, and the circulation ones are off in
  * catalogue mode. Kept apart from [InstanceFeatures]' own fields and persisted as one JSON
  * value, so a new 0.9.0 flag is one field here and one line in [from]. Pure.

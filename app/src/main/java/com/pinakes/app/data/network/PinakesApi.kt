@@ -47,7 +47,7 @@ import retrofit2.http.Path
 import retrofit2.http.Query
 
 /**
- * Pinakes Mobile API (`/api/v1`). Base URL is the user-entered instance URL + `/api/v1/`.
+ * Pinakora Mobile API (`/api/v1`). Base URL is the user-entered instance URL + `/api/v1/`.
  *
  * The [AuthInterceptor] injects `Authorization: Bearer <token>` on every call except the
  * public ones, which are tagged [NO_AUTH] so the interceptor skips them.

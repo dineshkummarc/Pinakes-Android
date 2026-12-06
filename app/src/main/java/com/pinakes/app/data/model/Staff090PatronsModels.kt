@@ -3,7 +3,7 @@ package com.pinakes.app.data.model
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
-// Pinakes 0.9.0 patron tools (Mobile API 1.10.0, tags staff-patrons, staff-ledger,
+// Pinakora 0.9.0 patron tools (Mobile API 1.10.0, tags staff-patrons, staff-ledger,
 // staff-attendance, staff-user-import). Every field has a default: older servers omit the
 // newer keys, and the server is free to add more. Money is always integer cents in the
 // server's `currency`.

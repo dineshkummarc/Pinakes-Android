@@ -140,7 +140,7 @@ data class LoanEditDraft(
 }
 
 /**
- * Servers older than Pinakes 0.9.6 leave `late_fine` out of mutation responses: when [after]
+ * Servers older than Pinakora 0.9.6 leave `late_fine` out of mutation responses: when [after]
  * drops the fine [before] carried, the detail is fetched again rather than trusting either.
  */
 internal fun mutationDroppedLateFine(before: StaffLoan?, after: StaffLoan): Boolean =

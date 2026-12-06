@@ -5,7 +5,7 @@ import com.pinakes.app.R
 import com.pinakes.app.data.network.ApiResult
 
 /**
- * The error codes of the Pinakes 0.9.0 patron tools mapped to the app's wording, checked before
+ * The error codes of the Pinakora 0.9.0 patron tools mapped to the app's wording, checked before
  * [StaffErrors]. Unknown codes return null: the caller shows the server message (a 422
  * `validation` always carries the precise one). Pure.
  */

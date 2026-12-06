@@ -141,7 +141,7 @@ fun StaffUserScreen(onNavigateUp: () -> Unit, onOpenLoan: (Int) -> Unit, onNewLo
                             }
                         }
                     }
-                    // Pinakes 0.9.0: photo, patron type, card renewal and printout, balance.
+                    // Pinakora 0.9.0: photo, patron type, card renewal and printout, balance.
                     item(key = "s090-patron") {
                         com.pinakes.app.ui.screens.staff.s090.patrons.Staff090PatronSection(
                             user, areas.s090, onChanged = vm::refresh, onOpenLedger = onOpenLedger, onForbidden = onNavigateUp,

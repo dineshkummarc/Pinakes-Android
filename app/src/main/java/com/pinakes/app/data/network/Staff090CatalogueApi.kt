@@ -27,7 +27,7 @@ import retrofit2.http.Path
 import retrofit2.http.Query
 
 /**
- * Pinakes 0.9.0 cataloguing areas (Mobile API 1.10.0): suppliers (module `suppliers`), MARC
+ * Pinakora 0.9.0 cataloguing areas (Mobile API 1.10.0): suppliers (module `suppliers`), MARC
  * import/export and copy cataloguing (module `marc`, z39-server plugin). Catalogue card PDFs and
  * the MARC export are binary downloads through [com.pinakes.app.data.repository.StaffFilesRepository].
  */

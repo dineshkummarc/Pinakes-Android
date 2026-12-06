@@ -66,7 +66,7 @@ data class HealthPayload(
     // When true the instance is a read-only browsable catalog: loans, reservations and
     // wishlist are disabled (and the matching booleans in [features] are false).
     @SerialName("catalogue_mode") val catalogueMode: Boolean = false,
-    // Server-authoritative approval mode (Mobile API since Pinakes 0.7.46).
+    // Server-authoritative approval mode (Mobile API since Pinakora 0.7.46).
     @SerialName("loan_approval_required") val loanApprovalRequired: Boolean = true,
     @SerialName("app_access_enabled") val appAccessEnabled: Boolean = false,
     @SerialName("registration_enabled") val registrationEnabled: Boolean = false,
@@ -117,16 +117,16 @@ data class HealthFeatures(
     @SerialName("staff_frbr") val staffFrbr: Boolean = false,
     @SerialName("staff_digital_library") val staffDigitalLibrary: Boolean = false,
     @SerialName("staff_librarything") val staffLibraryThing: Boolean = false,
-    // Pinakes 0.9.0 feature toggles (Mobile API 1.9.1), each already false in catalogue mode.
+    // Pinakora 0.9.0 feature toggles (Mobile API 1.9.1), each already false in catalogue mode.
     // Older servers omit them: no fines ledger, no closures calendar, no patron-type rules.
     val fines: Boolean = false,
     @SerialName("closures_calendar") val closuresCalendar: Boolean = false,
     @SerialName("circulation_rules") val circulationRules: Boolean = false,
-    // Pinakes 0.9.0 splits consultation-only copies off the rules matrix: with this switch on
+    // Pinakora 0.9.0 splits consultation-only copies off the rules matrix: with this switch on
     // and `circulation_rules` off, `loanable` can still be false. A server that predates the
     // split omits the key and ties consultation to `circulation_rules`, as before.
     @SerialName("consultation_only") val consultationOnly: Boolean = false,
-    // Mobile API 1.10.0: the effective state of every other Pinakes 0.9.0 module.
+    // Mobile API 1.10.0: the effective state of every other Pinakora 0.9.0 module.
     val stocktake: Boolean = false,
     val marc: Boolean = false,
     @SerialName("visitor_log") val visitorLog: Boolean = false,
@@ -403,7 +403,7 @@ data class BookDetail(
 }
 
 /**
- * One digital file of a record. Servers from Pinakes 0.8.6 (issue #480) say who may open
+ * One digital file of a record. Servers from Pinakora 0.8.6 (issue #480) say who may open
  * it and what this reader may do: a closed file keeps its entry with an empty [url] and
  * the reason in [access]. Older servers send neither field, and every file is open.
  */
@@ -622,7 +622,7 @@ data class CirculationRequestResult(
     @SerialName("auto_approved") val autoApproved: Boolean? = null,
     val status: String? = null, // pendente | da_ritirare | prenotato (Pinakes 0.9.0)
     // Start day of an approved loan that begins on a later open day (`prenotato`): the library
-    // is closed today. Null otherwise, and on servers before Pinakes 0.9.0.
+    // is closed today. Null otherwise, and on servers before Pinakora 0.9.0.
     @SerialName("start_date") val startDate: String? = null,
 ) {
     val kind: CirculationRequestKind

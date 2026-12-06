@@ -18,7 +18,7 @@ import com.pinakes.app.data.staff.Staff090Areas
 import com.pinakes.app.ui.screens.staff.FormSectionTitle
 import com.pinakes.app.ui.screens.staff.StaffActionRow
 
-/** The staff hub's Pinakes 0.9.0 sections; [onOpen] receives a [Staff090Routes] entry. */
+/** The staff hub's Pinakora 0.9.0 sections; [onOpen] receives a [Staff090Routes] entry. */
 @Composable
 internal fun Staff090HubSections(areas: Staff090Areas, onOpen: (String) -> Unit) {
     if (areas.stocktake || areas.anyPatronDesk) {

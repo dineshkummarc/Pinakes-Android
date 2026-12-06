@@ -47,7 +47,7 @@ sealed interface LedgerWrite {
 }
 
 /**
- * The Pinakes 0.9.0 patron tools (Mobile API 1.10.0): patron record, ledger, visitor log and
+ * The Pinakora 0.9.0 patron tools (Mobile API 1.10.0): patron record, ledger, visitor log and
  * patron CSV import. Every call goes through [staffCall], so a demoted operator loses the staff
  * area on the first refused call. Writes that may be retried carry the caller's
  * Idempotency-Key (mandatory on the ledger).

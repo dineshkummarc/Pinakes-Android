@@ -24,7 +24,7 @@ import javax.net.ssl.X509TrustManager
  * "CA Issuers" URL — exactly what a browser does, and what OkHttp / Android's default TLS stack
  * does NOT.
  *
- * Why: self-hosted Pinakes instances behind QNAP / Synology reverse proxies routinely serve an
+ * Why: self-hosted Pinakora instances behind QNAP / Synology reverse proxies routinely serve an
  * incomplete chain (leaf only, or leaf + wrong intermediate). Browsers — and Firefox with its own
  * store — paper over this by fetching the intermediate from the AIA URL; the native app, using the
  * system trust store with no AIA fetching, fails the handshake with

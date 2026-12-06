@@ -71,7 +71,7 @@ data class InstanceFeatures(
     val staffDigitalLibraryAvailable: Boolean = false,
     val staffLibraryThingAvailable: Boolean = false,
     /**
-     * Pinakes 0.9.0 toggles (`features.fines`, `closures_calendar`, `circulation_rules`). Hidden
+     * Pinakora 0.9.0 toggles (`features.fines`, `closures_calendar`, `circulation_rules`). Hidden
      * until a server advertises them: an older server has no ledger, no closures calendar and
      * no patron-type rules, and the app then behaves exactly as before.
      */
@@ -85,7 +85,7 @@ data class InstanceFeatures(
     val circulationRulesAvailable: Boolean = false,
     /** `features.consultation_only`: consultation-only copies apply on their own switch. */
     val consultationOnlyAvailable: Boolean = false,
-    /** Pinakes 0.9.0 modules and staff areas (Mobile API 1.10.0). */
+    /** Pinakora 0.9.0 modules and staff areas (Mobile API 1.10.0). */
     val staff090: Staff090Flags = Staff090Flags.None,
 ) {
     /** Library tab (loans + reservations) is shown only when at least one of them is enabled. */
@@ -102,7 +102,7 @@ data class InstanceFeatures(
     /**
      * Whether the book page asks the server up front if the reader may borrow or join the
      * waitlist: patron-type rules close the waitlist, and consultation-only copies close the
-     * loan, each on its own switch since Pinakes 0.9.0.
+     * loan, each on its own switch since Pinakora 0.9.0.
      */
     val viewerRulesAvailable: Boolean get() = circulationRulesAvailable || consultationOnlyAvailable
 

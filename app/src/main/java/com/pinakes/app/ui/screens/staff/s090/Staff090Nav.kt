@@ -11,7 +11,7 @@ import com.pinakes.app.ui.screens.staff.s090.patrons.patronsGraph
 import com.pinakes.app.ui.screens.staff.s090.stocktake.stocktakeGraph
 
 /**
- * Entry routes of the Pinakes 0.9.0 staff tools (Mobile API 1.10.0). Each area registers
+ * Entry routes of the Pinakora 0.9.0 staff tools (Mobile API 1.10.0). Each area registers
  * its own screens in its package (`stocktake`, `patrons`, `library`, `catalogue`); this file
  * only names the doors other screens open.
  */

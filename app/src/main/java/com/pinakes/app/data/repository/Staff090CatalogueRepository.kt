@@ -48,7 +48,7 @@ data class MarcUploadOptions(
 )
 
 /**
- * Pinakes 0.9.0 cataloguing (Mobile API 1.10.0): suppliers, MARC import, copy cataloguing.
+ * Pinakora 0.9.0 cataloguing (Mobile API 1.10.0): suppliers, MARC import, copy cataloguing.
  * Every call goes through [staffCall] (a 403 `forbidden` drops the role). The envelope's meta
  * is read raw, because these routes answer keys the shared [Meta] does not carry. Uploads,
  * chunks and catalogue searches use the long-timeout client.

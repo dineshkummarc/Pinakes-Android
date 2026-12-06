@@ -41,7 +41,7 @@ import retrofit2.http.Query
 import retrofit2.http.Streaming
 
 /**
- * Pinakes 0.9.0 patron tools (Mobile API 1.10.0): patron types, card renewal and photo
+ * Pinakora 0.9.0 patron tools (Mobile API 1.10.0): patron types, card renewal and photo
  * (`staff-patrons`), the ledger (`staff-ledger`, module fines), the visitor log
  * (`staff-attendance`, module visitor_log) and the patron CSV import (`staff-user-import`).
  * PDFs and CSVs go through [StaffContentApi.download] like every staff export.

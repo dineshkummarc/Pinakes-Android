@@ -47,7 +47,7 @@ import com.pinakes.app.ui.components.SectionHeader
 import com.pinakes.app.ui.theme.Spacing
 
 /**
- * The reader's balance and movements (fines ledger, Pinakes 0.9.0). Reached from the profile
+ * The reader's balance and movements (fines ledger, Pinakora 0.9.0). Reached from the profile
  * only while `/health` advertises `features.fines`; if the library turns fines off meanwhile
  * the server answers 404 `feature_disabled` and the page simply closes.
  */

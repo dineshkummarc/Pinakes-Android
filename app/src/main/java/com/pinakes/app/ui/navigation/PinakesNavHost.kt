@@ -628,7 +628,7 @@ fun PinakesNavHost(navController: NavHostController = rememberNavController()) {
             IssueDetailScreen(onNavigateUp = { navController.popBackStack() }, onOpenArticle = { navController.navigate(Routes.standaloneArticle(it)) }, onFindArticles = { navController.navigate(Routes.standaloneArticles(issueId = it)) })
         }
 
-        // ---- Pinakes 0.9.0 staff tools (Mobile API 1.10.0) ----
+        // ---- Pinakora 0.9.0 staff tools (Mobile API 1.10.0) ----
         staff090Graph(navController, Staff090Transitions(slideIn, slideOut))
     }
 }

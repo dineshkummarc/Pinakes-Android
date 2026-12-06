@@ -3,7 +3,7 @@ package com.pinakes.app.data.model
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
-// Inventory stocktake (Mobile API 1.10.0, Pinakes 0.9.0 /admin/inventory; tag `staff-stocktake`).
+// Inventory stocktake (Mobile API 1.10.0, Pinakora 0.9.0 /admin/inventory; tag `staff-stocktake`).
 // The phone is the scanner of a revision session. Codes are the API's English ones (`found`,
 // `misplaced`, `open`, `lost`, ...); labels come already translated by the server. Every field
 // has a default: the server may add keys, and a missing one must never break a scan.

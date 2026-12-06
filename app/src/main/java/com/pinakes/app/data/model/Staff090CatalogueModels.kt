@@ -8,7 +8,7 @@ import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.contentOrNull
 import kotlinx.serialization.json.booleanOrNull
 
-// Pinakes 0.9.0 cataloguing areas (Mobile API 1.10.0): suppliers, catalogue cards, MARC import
+// Pinakora 0.9.0 cataloguing areas (Mobile API 1.10.0): suppliers, catalogue cards, MARC import
 // and export, copy cataloguing. Every field has a default, so a server that omits one still
 // decodes.
 

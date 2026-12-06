@@ -3,7 +3,7 @@ package com.pinakes.app.data.staff
 import com.pinakes.app.data.store.InstanceFeatures
 
 /**
- * Which Pinakes 0.9.0 staff tools (Mobile API 1.10.0) the app shows. Each one needs the staff
+ * Which Pinakora 0.9.0 staff tools (Mobile API 1.10.0) the app shows. Each one needs the staff
  * area, the server's `staff_<area>` flag and a connection: they all act on the server, so
  * offline they are hidden, never shown disabled. Whether the user may change a setting is the
  * server's answer (`can_configure`, `can_edit`, ...); [admin] only hides the screens an administrator
@@ -26,7 +26,7 @@ data class Staff090Areas(
     val catalogueCards: Boolean = false,
     val marc: Boolean = false,
     val attendance: Boolean = false,
-    /** The visitor log also checks in a member picked by name (Mobile API 1.11.0, Pinakes 0.9.2). */
+    /** The visitor log also checks in a member picked by name (Mobile API 1.11.0, Pinakora 0.9.2). */
     val attendanceMemberPick: Boolean = false,
     val statistics: Boolean = false,
     val userImport: Boolean = false,

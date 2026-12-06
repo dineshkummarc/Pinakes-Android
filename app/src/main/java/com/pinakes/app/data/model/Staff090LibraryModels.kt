@@ -6,7 +6,7 @@ import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.contentOrNull
 
-// Library settings of the Pinakes 0.9.0 modules (Mobile API 1.10.0, areas `library_settings`,
+// Library settings of the Pinakora 0.9.0 modules (Mobile API 1.10.0, areas `library_settings`,
 // `circulation_rules`, `closures_calendar`). Money is always integer cents in the server's
 // `currency`; a null number or amount means "not set here, inherited from the layer above".
 

@@ -179,7 +179,7 @@ data class LoanEditRequest(
     @SerialName("loaned_at") val loanedAt: String? = null,
     @SerialName("due_at") val dueAt: String? = null,
     /**
-     * Pinakes 0.9.6: moving an overdue loan's due date forward waives the fine accrued so far,
+     * Pinakora 0.9.6: moving an overdue loan's due date forward waives the fine accrued so far,
      * with this reason (422 validation_error, meta.field waive_reason, without it).
      */
     @SerialName("waive_reason") val waiveReason: String? = null,
@@ -247,7 +247,7 @@ data class ReservationWrite(
     @SerialName("expires_at") val expiresAt: String? = null,
     @SerialName("requested_from") val requestedFrom: String? = null,
     @SerialName("requested_to") val requestedTo: String? = null,
-    // Pinakes 0.9.0: staff may ignore the patron type's reservation limits, as the website's
+    // Pinakora 0.9.0: staff may ignore the patron type's reservation limits, as the website's
     // "new reservation" form allows. Null is omitted, so an older server never sees the key.
     @SerialName("override_limits") val overrideLimits: Boolean? = null,
 )

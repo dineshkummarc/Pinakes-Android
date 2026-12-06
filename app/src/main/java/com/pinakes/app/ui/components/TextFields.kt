@@ -40,7 +40,7 @@ import androidx.compose.ui.text.input.VisualTransformation
 private val FullRoundedShape = RoundedCornerShape(50)
 
 /**
- * Standard outlined text field — Pinakes chrome (small shape, primary focus border).
+ * Standard outlined text field — Pinakora chrome (small shape, primary focus border).
  */
 @Composable
 fun PinakesTextField(

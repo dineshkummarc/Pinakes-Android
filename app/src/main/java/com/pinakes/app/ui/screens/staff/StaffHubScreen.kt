@@ -61,7 +61,7 @@ data class StaffHubPhase2(
     val onPeriodicals: () -> Unit = {},
     val onClubs: () -> Unit = {},
     val onWorks: () -> Unit = {},
-    /** Pinakes 0.9.0 tools: receives a [com.pinakes.app.ui.screens.staff.s090.Staff090Routes] entry. */
+    /** Pinakora 0.9.0 tools: receives a [com.pinakes.app.ui.screens.staff.s090.Staff090Routes] entry. */
     val onStaff090: (String) -> Unit = {},
 )
 

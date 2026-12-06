@@ -119,7 +119,7 @@ class NetworkModule(private val session: SessionStore, private val cacheDir: Fil
     @Volatile
     private var cachedLongPluginsBaseUrl: String? = null
 
-    /** Pinakes 0.9.0 staff areas: one Retrofit service per area, created on demand by type. */
+    /** Pinakora 0.9.0 staff areas: one Retrofit service per area, created on demand by type. */
     private val cachedTypedApis = mutableMapOf<Class<*>, Any>()
     private val cachedLongTypedApis = mutableMapOf<Class<*>, Any>()
     private var cachedLongTypedBaseUrl: String? = null
@@ -273,7 +273,7 @@ class NetworkModule(private val session: SessionStore, private val cacheDir: Fil
     }
 
     /**
-     * A Retrofit service of the Pinakes 0.9.0 staff areas (Mobile API 1.10.0), same base URL
+     * A Retrofit service of the Pinakora 0.9.0 staff areas (Mobile API 1.10.0), same base URL
      * and bearer token as [api]. Each area declares its own interface and asks for it here,
      * so adding an area touches no accessor of this class.
      */

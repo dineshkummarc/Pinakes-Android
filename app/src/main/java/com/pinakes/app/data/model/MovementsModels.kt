@@ -6,7 +6,7 @@ import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.JsonNames
 
 /**
- * `GET /me/movements` (Mobile API 1.9.0, Pinakes 0.9.0 fines ledger): the reader's balance
+ * `GET /me/movements` (Mobile API 1.9.0, Pinakora 0.9.0 fines ledger): the reader's balance
  * (positive = owed to the library), the fines still accruing on overdue loans and the ledger
  * entries, newest first. Every field is optional so a partial payload never crashes the page;
  * a server without the ledger answers 404 `feature_disabled` and the page is not offered.

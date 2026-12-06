@@ -15,7 +15,7 @@ data class StatusLabel(@param:StringRes val resId: Int?, val fallback: String? =
 /**
  * Maps backend loan/reservation `stato` values to a chip status + localizable label.
  *
- * The Pinakes API (`/me/loans`) emits RAW Italian DB enum values in `status`. Every known
+ * The Pinakora API (`/me/loans`) emits RAW Italian DB enum values in `status`. Every known
  * value is mapped to a colour bucket ([AvailabilityStatus]) and a localized [StatusLabel];
  * unknown values fall through to a title-cased fallback so the chip never renders an
  * untranslated snake_case string.

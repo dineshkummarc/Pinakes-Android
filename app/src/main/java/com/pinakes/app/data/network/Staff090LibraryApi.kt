@@ -31,7 +31,7 @@ import retrofit2.http.Path
 import retrofit2.http.Query
 
 /**
- * Library settings of the Pinakes 0.9.0 modules (Mobile API 1.10.0): Settings → Modules,
+ * Library settings of the Pinakora 0.9.0 modules (Mobile API 1.10.0): Settings → Modules,
  * Loans and Cards, patron types and the rules matrix, the closures calendar. Write bodies are
  * [JsonObject]s: a partial save names only the changed keys, and a JSON null is meaningful
  * ("inherit" for a type or a cell), which the app-wide Json (explicitNulls = false) would drop.
