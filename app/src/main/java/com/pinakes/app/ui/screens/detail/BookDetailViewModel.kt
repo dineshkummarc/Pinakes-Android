@@ -51,7 +51,7 @@ data class BookDetailUiState(
     /** Device connectivity: a page loaded online hides its loan actions when it drops. */
     val connected: Boolean = true,
     /**
-     * What this reader's patron type allows on the title (Pinakes 0.9.0), from the availability
+     * What this reader's patron type allows on the title (Pinakora 0.9.0), from the availability
      * payload; null until known (older server, rules off, fetch failed): the usual button then.
      */
     val rules: ViewerRules? = null,
@@ -237,7 +237,7 @@ class BookDetailViewModel @Inject constructor(
                     // A `not_available` refusal carries the server's own explanation (the
                     // longest loan still possible, and from which day the book is booked):
                     // that message, not the generic conflict text, is what the reader sees.
-                    // Patron-type refusals (Pinakes 0.9.0) get our wording and turn the button
+                    // Patron-type refusals (Pinakora 0.9.0) get our wording and turn the button
                     // into its disabled state; unknown codes keep the server's message.
                     val ownText = CirculationRules.requestErrorRes(res)
                     val rules = CirculationRules.rulesAfterRefusal(_state.value.rules, res.code)

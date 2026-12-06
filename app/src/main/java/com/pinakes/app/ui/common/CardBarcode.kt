@@ -17,7 +17,7 @@ import androidx.compose.ui.unit.dp
 import com.google.zxing.oned.Code128Writer
 
 /**
- * The library card code as a Code128 barcode, the default of the printed card (Pinakes 0.9.0,
+ * The library card code as a Code128 barcode, the default of the printed card (Pinakora 0.9.0,
  * Settings → Cards) and what the desk and the visitor-log kiosk scan. Pure, unit-tested.
  */
 object CardBarcode {

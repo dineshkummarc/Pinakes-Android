@@ -48,7 +48,7 @@ sealed interface PenaltyInput {
  * every action); this only decides what to show and how to open it.
  */
 object LoanActions {
-    /** Largest penalty the server accepts: the patron ledger maximum (Pinakes 0.9.6). */
+    /** Largest penalty the server accepts: the patron ledger maximum (Pinakora 0.9.6). */
     const val MAX_PENALTY = 999_999.99
 
     /** The known actions of [loan], in the server's order; unknown values are ignored. */
@@ -66,7 +66,7 @@ object LoanActions {
 
     /**
      * Moving [loan]'s due date forward to [newDueAt] (yyyy-MM-dd) while it is overdue and a late
-     * fine is accruing waives that fine, so the server wants a reason (Pinakes 0.9.6). The server
+     * fine is accruing waives that fine, so the server wants a reason (Pinakora 0.9.6). The server
      * stays the authority: its 422 on `waive_reason` also opens the field.
      */
     fun extensionNeedsReason(loan: StaffLoan, newDueAt: String?): Boolean {

@@ -7,7 +7,7 @@ import com.pinakes.app.data.network.ApiResult
 import com.pinakes.app.data.network.ErrorCodes
 
 /**
- * What the reader's patron type allows on a title (Pinakes 0.9.0 circulation rules), read off
+ * What the reader's patron type allows on a title (Pinakora 0.9.0 circulation rules), read off
  * `GET /catalog/books/{id}/availability`. Both default to the pre-0.9.0 behaviour, so an older
  * server, or a page whose availability was not fetched, keeps the usual button.
  */

@@ -102,7 +102,7 @@ data class StaffUser(
     @SerialName("active_reservations") val activeReservations: Int = 0,
     val eligible: Boolean = true,
     @SerialName("eligibility_reason") val eligibilityReason: String? = null,
-    // Mobile API 1.10.0 (Pinakes 0.9.0 patron fields): absent on older servers.
+    // Mobile API 1.10.0 (Pinakora 0.9.0 patron fields): absent on older servers.
     @SerialName("patron_type") val patronType: StaffPatronTypeRef? = null,
     @SerialName("has_photo") val hasPhoto: Boolean = false,
     @SerialName("photo_url") val photoUrl: String? = null,
@@ -125,7 +125,7 @@ data class StaffUserDetail(
     @SerialName("active_reservations") val activeReservations: Int = 0,
     val eligible: Boolean = true,
     @SerialName("eligibility_reason") val eligibilityReason: String? = null,
-    // Mobile API 1.10.0 (Pinakes 0.9.0 patron fields): absent on older servers.
+    // Mobile API 1.10.0 (Pinakora 0.9.0 patron fields): absent on older servers.
     @SerialName("patron_type") val patronType: StaffPatronTypeRef? = null,
     @SerialName("has_photo") val hasPhoto: Boolean = false,
     @SerialName("photo_url") val photoUrl: String? = null,

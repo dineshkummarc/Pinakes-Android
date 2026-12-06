@@ -91,7 +91,7 @@ data class CopyDraft(
     val status: String = "",
     val notes: String = "",
     val originalStatus: String = "",
-    /** Kept for in-house consultation (Pinakes 0.9.0 `consultation_only`), as edited and as loaded. */
+    /** Kept for in-house consultation (Pinakora 0.9.0 `consultation_only`), as edited and as loaded. */
     val consultationOnly: Boolean = false,
     val originalConsultationOnly: Boolean = false,
 ) {
@@ -248,7 +248,7 @@ internal fun copyStateLabel(copy: StaffCopy, lookups: StaffLookups): String =
 
 /**
  * The second line of a copy row: its state, "consultation only" when the copy is kept in the
- * library (Pinakes 0.9.0 `consultation_only`), then its notes. Blank parts are dropped.
+ * library (Pinakora 0.9.0 `consultation_only`), then its notes. Blank parts are dropped.
  */
 internal fun copySummary(copy: StaffCopy, stateLabel: String, consultationLabel: String): String =
     listOfNotNull(

@@ -297,7 +297,7 @@ private fun ProfileContent(
         // Read-only membership info (only shown when the server provides it).
         val cardNumber = profile.codiceTessera?.takeIf { it.isNotBlank() }
         val cardExpiry = profile.cardExpiresAt?.takeIf { it.isNotBlank() }
-        // Patron type (Pinakes 0.9.0 circulation rules), when /me names it.
+        // Patron type (Pinakora 0.9.0 circulation rules), when /me names it.
         val patronType = profile.patronType?.let { it.name?.takeIf(String::isNotBlank) ?: it.code?.takeIf(String::isNotBlank) }
         if (cardNumber != null || cardExpiry != null || patronType != null) {
             Spacer(Modifier.height(Spacing.xl))

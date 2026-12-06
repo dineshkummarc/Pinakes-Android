@@ -17,7 +17,7 @@ object StaffErrors {
         "not_eligible" -> R.string.staff_err_not_eligible
         "not_available" -> R.string.staff_err_not_available
         "max_loans_reached" -> R.string.staff_err_max_loans
-        // Circulation rules of the borrower's patron type (Pinakes 0.9.0).
+        // Circulation rules of the borrower's patron type (Pinakora 0.9.0).
         "media_limit_reached" -> R.string.staff_err_media_limit
         "not_loanable" -> R.string.staff_err_not_loanable
         "reservations_disabled" -> R.string.staff_err_reservations_disabled

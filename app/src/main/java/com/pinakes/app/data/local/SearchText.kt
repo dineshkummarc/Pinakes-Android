@@ -49,7 +49,7 @@ object SearchText {
     }
 
     /**
-     * [query] without the quotes that mark an exact spelling online (Pinakes #501): straight and
+     * [query] without the quotes that mark an exact spelling online (Pinakora #501): straight and
      * typographic quotes, as the server reads them. The offline key folds accents, so it cannot
      * tell "Häffner" from "Haffner"; without this the quotes themselves were searched for and a
      * quoted query found nothing offline. An inch mark (a straight or closing quote right after

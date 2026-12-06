@@ -89,7 +89,7 @@ object MoneyFormat {
     }
 }
 
-/** Balance and movements of the fines ledger (Pinakes 0.9.0). */
+/** Balance and movements of the fines ledger (Pinakora 0.9.0). */
 @HiltViewModel
 class MovementsViewModel @Inject constructor(
     private val library: LibraryRepository,

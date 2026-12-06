@@ -152,7 +152,7 @@ data class HealthFeatures(
     @SerialName("staff_catalogue_cards") val staffCatalogueCards: Boolean = false,
     @SerialName("staff_marc") val staffMarc: Boolean = false,
     @SerialName("staff_attendance") val staffAttendance: Boolean = false,
-    // Mobile API 1.11.0 (Pinakes 0.9.2): a check-in may name a member picked from the search.
+    // Mobile API 1.11.0 (Pinakora 0.9.2): a check-in may name a member picked from the search.
     @SerialName("staff_attendance_member_pick") val staffAttendanceMemberPick: Boolean = false,
     @SerialName("staff_statistics") val staffStatistics: Boolean = false,
     @SerialName("staff_user_import") val staffUserImport: Boolean = false,
@@ -270,7 +270,7 @@ data class UserProfile(
     @SerialName("custom_fields") val customFields: List<CustomFieldValue> = emptyList(),
     /** Fields the library hides (`sesso`, `cod_fiscale`); their keys are omitted from `/me`. */
     @SerialName("hidden_fields") val hiddenFields: List<String> = emptyList(),
-    /** The reader's patron type (Pinakes 0.9.0 circulation rules); null when the server omits it. */
+    /** The reader's patron type (Pinakora 0.9.0 circulation rules); null when the server omits it. */
     @SerialName("patron_type") val patronType: PatronTypeRef? = null,
 ) {
     val fullName: String get() = listOf(nome, cognome).filter { it.isNotBlank() }.joinToString(" ")
@@ -620,7 +620,7 @@ data class CirculationRequestResult(
     @SerialName("book_id") val bookId: Int = 0,
     @SerialName("loan_id") val loanId: Int? = null,
     @SerialName("auto_approved") val autoApproved: Boolean? = null,
-    val status: String? = null, // pendente | da_ritirare | prenotato (Pinakes 0.9.0)
+    val status: String? = null, // pendente | da_ritirare | prenotato (Pinakora 0.9.0)
     // Start day of an approved loan that begins on a later open day (`prenotato`): the library
     // is closed today. Null otherwise, and on servers before Pinakora 0.9.0.
     @SerialName("start_date") val startDate: String? = null,

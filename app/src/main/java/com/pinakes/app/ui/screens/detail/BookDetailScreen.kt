@@ -437,7 +437,7 @@ internal fun DetailContent(
     onReserve: () -> Unit,
     onToggleWishlist: () -> Unit,
     onShowMessage: (String) -> Unit,
-    /** The reader's circulation rules for this title (Pinakes 0.9.0); null = not known, usual button. */
+    /** The reader's circulation rules for this title (Pinakora 0.9.0); null = not known, usual button. */
     rules: ViewerRules? = null,
     onFindWorks: (String, Int?) -> Unit = { _, _ -> },
     /** Revalidates a signed file on the server, preserving this page while the request runs. */
