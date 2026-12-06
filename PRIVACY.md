@@ -4,7 +4,7 @@ _Technical privacy description updated: 2026-09-09. The publisher has confirmed
 the controller and contact below. Retention details and the remaining release
 gates still need verification before this becomes the final Play privacy policy._
 
-Pinakes Android is an open-source client app that connects to a **Pinakes
+Pinakora Android is an open-source client app that connects to a **Pinakes
 library instance chosen by you**. Library services use that instance's server.
 The app also integrates Sentry for crash diagnostics and loads media from URLs
 supplied by the library; not all requests are limited to the library's domain.
