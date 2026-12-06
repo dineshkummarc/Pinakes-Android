@@ -46,7 +46,7 @@
   "onboarding_status_secure_warn": "Unsichere Verbindung (http); nicht empfohlen",
   "onboarding_status_app_access_ok": "Der Zugriff über die mobile App ist aktiviert",
   "onboarding_status_app_access_warn": "Der Zugriff über die mobile App ist für diese Bibliothek deaktiviert",
-  "onboarding_version_prefix": "Pinakes %1$s",
+  "onboarding_version_prefix": "Pinakora %1$s",
   "login_email_label": "E-Mail",
   "login_action_sign_in": "Anmelden",
   "login_use_different_library": "Eine andere Bibliothek verwenden",

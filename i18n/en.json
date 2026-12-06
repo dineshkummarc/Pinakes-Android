@@ -46,7 +46,7 @@
   "onboarding_status_secure_warn": "Insecure connection (http); not recommended",
   "onboarding_status_app_access_ok": "Mobile app access is enabled",
   "onboarding_status_app_access_warn": "Mobile app access is disabled on this library",
-  "onboarding_version_prefix": "Pinakes %1$s",
+  "onboarding_version_prefix": "Pinakora %1$s",
   "login_email_label": "Email",
   "login_action_sign_in": "Sign in",
   "login_use_different_library": "Use a different library",
