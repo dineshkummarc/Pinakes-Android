@@ -1,7 +1,7 @@
 # Mobile API — Architecture & Build Contract
 
 > Authoritative spec for the **Mobile API plugin**: a secure, per-user REST API
-> that lets a native app (Android first) connect to any Pinakes instance by URL,
+> that lets a native app (Android first) connect to any Pinakora instance by URL,
 > log in with email+password, and use search, reservations/loans, wishlist,
 > profile, messaging, and native push notifications.
 >
@@ -12,7 +12,7 @@
 
 ### Implemented extension: Mobile API 1.5.0 / Android 1.6.0
 
-The coordinated changes in Pinakes #458 and Android #41 add capability-gated Archives and library Desiderata, separate from circulation inventory and personal wishlist. Authenticated collection routes provide independent cursors, public archive hierarchy/metadata/documents/exports, and verified-account donation proposals with consent. Proposal UUIDs survive retries and process death; the server deduplicates per account and exposes account-scoped outcome recovery.
+The coordinated changes in Pinakora #458 and Android #41 add capability-gated Archives and library Desiderata, separate from circulation inventory and personal wishlist. Authenticated collection routes provide independent cursors, public archive hierarchy/metadata/documents/exports, and verified-account donation proposals with consent. Proposal UUIDs survive retries and process death; the server deduplicates per account and exposes account-scoped outcome recovery.
 
 Analytic article search supports shared author IDs, publisher, complete genre ancestry, language, container and keyword filters. Unsupported analytic filters require a server upgrade rather than returning unfiltered results. Book and article details expose complete bibliographic metadata, five server-generated citation styles and digital attachments; article RIS/MARCXML and protected staff-management links are retained. Old circulation routes stay compatible. See [the parity matrix](../docs/UWE-PARITY.md) and [release preparation](../docs/PLAY-RELEASES.md) for version dependencies and verified boundaries.
 
