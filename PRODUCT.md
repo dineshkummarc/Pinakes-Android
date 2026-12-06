@@ -1,9 +1,9 @@
-# Pinakes — Product context
+# Pinakora — Product context
 
 register: product
 
 ## Product purpose
-Native Android client for a Pinakes library instance. A member browses the
+Native Android client for a Pinakora library instance. A member browses the
 catalog, checks availability, borrows/reserves books, reads ebooks and listens to
 audiobooks, and manages their loans, wishlist and profile. The app SERVES the
 task: find a book, see if it's free, borrow it. The UI must disappear into that
