@@ -3,7 +3,7 @@
 Category: **Utility, Productivity, Communication, or Other** → the app is a
 library utility.
 
-Answer **No** to every content question — Pinakes has none of the following:
+Answer **No** to every content question — Pinakora has none of the following:
 
 | Question area | Answer |
 |---|---|

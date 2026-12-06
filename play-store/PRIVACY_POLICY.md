@@ -1,10 +1,10 @@
-# Pinakes — Privacy Policy
+# Pinakora — Privacy Policy
 
 _Last updated: 2026-07-31_
 
-Pinakes ("the app") is an open-source client for the Pinakes library
+Pinakes ("the app") is an open-source client for the Pinakora library
 management system. The app connects to a **Pinakes server that you or your
-library operate** ("your instance"). Pinakes is self-hosted: the app has no
+library operate** ("your instance"). Pinakora is self-hosted: the app has no
 central backend operated by the developer, and your catalogue, account and
 activity live on **your instance**, not on any server controlled by the
 developer.
@@ -61,7 +61,7 @@ profiling.
 
 - **On your device:** cleared on logout or uninstall.
 - **On your instance:** governed by the operator of that instance. To delete
-  your account or library data, contact the operator of the Pinakes instance
+  your account or library data, contact the operator of the Pinakora instance
   you use (for a library, its staff; for a self-hosted instance, its admin).
 - **Crash reports:** retained by Sentry per its retention settings and deleted
   automatically after that window.

@@ -47,7 +47,7 @@ off).
   Calendar, Web browsing, Advertising ID, Precise identifiers for ads.
 
 ## Notes to paste in the "data deletion" explanation
-> Account and library data are stored on the self-hosted Pinakes instance the
+> Account and library data are stored on the self-hosted Pinakora instance the
 > user connects to, not on a developer-operated backend. Users delete their
 > data by contacting the operator of that instance (library staff or the
 > instance administrator). On-device data is cleared on logout or uninstall.

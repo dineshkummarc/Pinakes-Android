@@ -1,4 +1,4 @@
-# Pinakes Android — Google Play publish checklist
+# Pinakora Android — Google Play publish checklist
 
 Everything the developer can automate is **done**; the rest is Play Console
 work + manual assets. Follow top to bottom.
@@ -62,7 +62,7 @@ D5:29:E0:E0:9F:C8:B0:3C:BC:67:25:FB:ED:3A:FD:3C:8E:52:9B:C1:38:78:2C:0A:BF:41:31
 ## 6. ⚠️ App access — the one that gets library apps rejected
 Pinakes needs a login **to a server**, so Google's reviewers cannot test it
 without one. In **App content → App access**, you MUST provide:
-- [ ] A reachable **demo Pinakes instance URL** (public, HTTPS).
+- [ ] A reachable **demo Pinakora instance URL** (public, HTTPS).
 - [ ] A **demo account** (username + password) with sample catalogue data.
 - [ ] Step-by-step login notes: "Open app → enter server URL `<demo-url>` →
       log in with `<demo-user>` / `<demo-pass>` → browse catalogue, request a
