@@ -1,4 +1,4 @@
-# Pinakes Android — autonomous build contract
+# Pinakora Android — autonomous build contract
 
 > Build a modern, well-styled native **Android** app that connects to a Pinakes
 > instance's Mobile API (`/api/v1`) and lets a library user search the catalog,
@@ -36,7 +36,7 @@
 
 ## Visual identity (the user emphasized style — get this right)
 
-- **Primary = brand magenta `#D70161`** (the Pinakes logo colour), **Secondary = indigo
+- **Primary = brand magenta `#D70161`** (the Pinakora logo colour), **Secondary = indigo
   `#6366F1`**, neutrals slate/gray. Material 3 dynamic-free, brand-coloured scheme.
 - **Typography: Inter** (bundle the font, or use the closest system fallback if bundling
   is risky). Clean, generous spacing, rounded cards, soft shadows.
@@ -95,13 +95,13 @@ screen (`/me/push/prefs`). Otherwise stub the prefs screen and note it in STATUS
 4. Run `./gradlew lint` and `./gradlew testDebugUnitTest` (if any tests) — best-effort.
 5. Write **`STATUS.md`** at the repo root: what builds, what's implemented vs partial vs
    TODO, the exact APK path, how to install (`adb install -r pinakes-debug.apk`), and how to
-   point it at a Pinakes instance (the local dev API is `http://<lan-ip>:8081`, app access
+   point it at a Pinakora instance (the local dev API is `http://<lan-ip>:8081`, app access
    must be enabled). Be honest — no spin.
 6. Write a short **README.md** (what it is, how to build, the tech stack).
 
 ## Conventions
 
-- This folder is OUTSIDE the Pinakes git repo — do NOT touch the Pinakes repo. `git init`
+- This folder is OUTSIDE the Pinakora git repo — do NOT touch the Pinakora repo. `git init`
   here is fine but optional; do NOT push anywhere.
 - Keep the build deterministic: pin all versions in `gradle/libs.versions.toml` (version
   catalog). No `+`/dynamic versions.
