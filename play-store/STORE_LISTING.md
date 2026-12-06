@@ -46,7 +46,7 @@ library's instance or your own. There is no central tracking backend, no ads,
 and no advertising identifiers. The app requests only network access.
 
 Pinakora is open source. To use the app you need access to a Pinakora server
-(https://github.com/fabiodalez-dev/Pinakes).
+(https://github.com/dineshkummarc/Pinakes).
 ```
 
 **Italiano**
@@ -73,7 +73,7 @@ centrale, nessuna pubblicità, nessun identificatore pubblicitario. L'app
 richiede solo l'accesso alla rete.
 
 Pinakora è open source. Per usare l'app serve l'accesso a un server Pinakes
-(https://github.com/fabiodalez-dev/Pinakes).
+(https://github.com/dineshkummarc/Pinakes).
 ```
 
 ## Metadata
@@ -83,7 +83,7 @@ Pinakora è open source. Per usare l'app serve l'accesso a un server Pinakes
 - **Contains ads:** No
 - **In-app purchases:** No
 - **Contact email:** info@fabiodalez.it
-- **Website:** https://github.com/fabiodalez-dev/Pinakes
+- **Website:** https://github.com/dineshkummarc/Pinakes
 - **Privacy policy URL:** https://fabiodalez.it/pinakes-privacy.html
 
 ## Graphic assets you must produce manually
