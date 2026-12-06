@@ -11,7 +11,7 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 /**
- * A staff reservation may ignore the patron type's reservation limits (Pinakes 0.9.0,
+ * A staff reservation may ignore the patron type's reservation limits (Pinakora 0.9.0,
  * `override_limits` on POST /staff/reservations), as the website's "new reservation" form allows.
  */
 class StaffReservationOverrideTest {

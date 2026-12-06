@@ -10,7 +10,7 @@ import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Test
 
-/** The library card code drawn as the printed card's Code128 (Pinakes 0.9.0) reads back as the code. */
+/** The library card code drawn as the printed card's Code128 (Pinakora 0.9.0) reads back as the code. */
 class CardBarcodeTest {
     private fun decode(modules: BooleanArray): String {
         val row = BitArray(modules.size + 2 * CardBarcode.QUIET_ZONE)

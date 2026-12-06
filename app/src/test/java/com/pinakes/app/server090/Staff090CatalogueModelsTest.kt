@@ -33,7 +33,7 @@ import org.junit.Test
 
 /**
  * The cataloguing payloads of Mobile API 1.10.0 decode with the app's Json settings. Every
- * sample under `resources/server090/catalogue` is a body the slot server (Pinakes 0.9.0-rc.1,
+ * sample under `resources/server090/catalogue` is a body the slot server (Pinakora 0.9.0-rc.1,
  * branch feat/mobile-staff-090) answered to curl on 2026-11-01.
  */
 class Staff090CatalogueModelsTest {

@@ -27,7 +27,7 @@ import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
 
 /**
- * `loanable=false` / `reservations_enabled=false` (Pinakes 0.9.0): the loan button stays on the
+ * `loanable=false` / `reservations_enabled=false` (Pinakora 0.9.0): the loan button stays on the
  * page, disabled, with the reason under it; unknown rules keep the usual, tappable button.
  */
 @RunWith(RobolectricTestRunner::class)

@@ -13,7 +13,7 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 /**
- * Consultation-only copies from the copy editor (Pinakes 0.9.0): `consultation_only` on
+ * Consultation-only copies from the copy editor (Pinakora 0.9.0): `consultation_only` on
  * `PUT /staff/copies/{id}`, sent only when it changed and the server applies the module.
  */
 class StaffCopyConsultationTest {

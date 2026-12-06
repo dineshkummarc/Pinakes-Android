@@ -9,7 +9,7 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
-/** `/health.features.{fines,closures_calendar,circulation_rules}` (Pinakes 0.9.0) → app flags. */
+/** `/health.features.{fines,closures_calendar,circulation_rules}` (Pinakora 0.9.0) → app flags. */
 class FeatureFlags090Test {
     private val json = Json { ignoreUnknownKeys = true; coerceInputValues = true }
 
