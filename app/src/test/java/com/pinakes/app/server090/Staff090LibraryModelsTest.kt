@@ -31,7 +31,7 @@ import org.junit.Test
 
 /**
  * The library settings areas (Mobile API 1.10.0) decode the bodies the server really sends:
- * every sample under `test/resources/server090/library` was captured from a Pinakes 0.9.0
+ * every sample under `test/resources/server090/library` was captured from a Pinakora 0.9.0
  * instance (feat/mobile-staff-090) with curl, as an administrator and as a staff member.
  */
 class Staff090LibraryModelsTest {

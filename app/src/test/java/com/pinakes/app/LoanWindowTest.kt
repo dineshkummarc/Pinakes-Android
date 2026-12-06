@@ -16,7 +16,7 @@ import org.junit.Test
  * website calendar and the server's LoanWindow (Mobile API 1.8.2).
  */
 class LoanWindowTest {
-    /** A Pinakes 0.8.7 calendar: it always sends max_loan_duration_days (90 by default). */
+    /** A Pinakora 0.8.7 calendar: it always sends max_loan_duration_days (90 by default). */
     private fun calendar(vararg full: String, partial: List<String> = emptyList()) = AvailabilityCalendar(
         totalCopies = 1,
         maxLoanDurationDays = 90,
@@ -124,7 +124,7 @@ class LoanWindowTest {
     }
 
     @Test fun aServerThatIgnoresEndDateKeepsTheDefaultWindow() {
-        // Pinakes 0.8.6 (Mobile API 1.8.1): loan_duration_days but no max_loan_duration_days,
+        // Pinakora 0.8.6 (Mobile API 1.8.1): loan_duration_days but no max_loan_duration_days,
         // and POST /reservations ignores end_date. A booked day inside the window caps nothing.
         val old = calendar("2030-03-09").copy(maxLoanDurationDays = null)
         val window = loanWindowFrom("2030-03-04", old, 14)!!

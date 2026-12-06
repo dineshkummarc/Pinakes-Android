@@ -142,7 +142,7 @@ class Staff090LibraryFormsTest {
     }
 
     @Test fun theSameDayHandoverSwitchFollowsTheClosuresCalendarAndIsSentWhenChanged() {
-        // Pinakes 0.9.0+ sends the setting; staff may change it (it is not administrator-only).
+        // Pinakora 0.9.0+ sends the setting; staff may change it (it is not administrator-only).
         val l = data("s090_library_loans_staff_091", Staff090LibraryLoans.serializer())
         val field = LoansForm.fields(l).single { it.key == "same_day_handover_after_closure" }
         assertEquals(LoanFieldKind.BOOL, field.kind)

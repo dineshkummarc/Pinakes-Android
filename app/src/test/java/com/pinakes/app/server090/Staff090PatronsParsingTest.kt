@@ -44,7 +44,7 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 /**
- * The patron tools' models against bodies captured from a real Pinakes 0.9.0-rc.1 server
+ * The patron tools' models against bodies captured from a real Pinakora 0.9.0-rc.1 server
  * (Mobile API 1.10.0, branch feat/mobile-staff-090): `src/test/resources/server090/patrons`.
  * Decoded with the app's own Json settings (NetworkModule.json).
  */
@@ -66,7 +66,7 @@ class Staff090PatronsParsingTest {
     }
 
     @Test fun aServerThatTakesAPickedMemberSaysSo() {
-        // Pinakes 0.9.2 (Mobile API 1.11.0): the visitor log also checks in a member by id.
+        // Pinakora 0.9.2 (Mobile API 1.11.0): the visitor log also checks in a member by id.
         val areas = Staff090Areas.of("staff", InstanceFeatures.from(data<HealthPayload>("health_092")), online = true)
         assertTrue(areas.attendance && areas.attendanceMemberPick)
         // A 0.9.0 / 0.9.1 server has no flag: the search stays hidden.

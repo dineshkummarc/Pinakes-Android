@@ -26,7 +26,7 @@ import org.junit.Test
 /**
  * The stocktake and statistics areas (Mobile API 1.10.0) decode the bodies the server really
  * sends: every sample under `test/resources/server090/stocktake` was captured with curl from a
- * Pinakes 0.9.0 instance (feat/mobile-staff-090) as an administrator and as a staff member, on
+ * Pinakora 0.9.0 instance (feat/mobile-staff-090) as an administrator and as a staff member, on
  * shelves and copies created for the capture and removed afterwards.
  */
 class Staff090StocktakeModelsTest {

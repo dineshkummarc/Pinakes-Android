@@ -60,7 +60,7 @@ class FeatureFlags090Test {
     }
 
     @Test fun consultationOnlyIsReadOnItsOwnSwitch() {
-        // Pinakes 0.9.0: consultation-only copies have their own switch, so a title can be
+        // Pinakora 0.9.0: consultation-only copies have their own switch, so a title can be
         // consultation only with the patron-type rules off.
         val f = InstanceFeatures.from(health(""""circulation_rules":false,"consultation_only":true"""))
         assertFalse(f.circulationRulesAvailable)

@@ -12,7 +12,7 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
-/** Wire and presentation regressions for Pinakes 0.7.59–0.7.68 / Mobile API 1.4.4. */
+/** Wire and presentation regressions for Pinakora 0.7.59–0.7.68 / Mobile API 1.4.4. */
 class LatestReleaseContractTest {
 
     private val json = Json { ignoreUnknownKeys = true }
@@ -33,7 +33,7 @@ class LatestReleaseContractTest {
         assertEquals(CirculationRequestKind.LoanPending, pending.kind)
         assertEquals(CirculationRequestKind.LoanReadyForPickup, ready.kind)
         assertEquals(CirculationRequestKind.Unknown, CirculationRequestResult(type = "future").kind)
-        // Pinakes 0.9.0: approved with the library closed today, the loan starts on the next open
+        // Pinakora 0.9.0: approved with the library closed today, the loan starts on the next open
         // day; auto_approved is true but the book is not waiting at the desk yet.
         val scheduled = json.decodeFromString<Envelope<CirculationRequestResult>>(
             """{"data":{"type":"loan","book_id":7,"loan_id":9,"auto_approved":true,"status":"prenotato","start_date":"2026-11-02"},"meta":{},"error":null}""",

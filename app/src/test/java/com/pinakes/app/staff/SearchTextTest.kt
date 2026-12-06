@@ -36,7 +36,7 @@ class SearchTextTest {
     }
 
     @Test fun quotedQueriesSearchTheWordsOffline() {
-        // Pinakes #501: quotes ask the server for the exact spelling. Offline the key folds
+        // Pinakora #501: quotes ask the server for the exact spelling. Offline the key folds
         // accents, so the quotes go and the words are searched as they would be unquoted.
         assertEquals("rolf haffner", SearchText.queryPattern("\"Rolf Häffner\""))
         assertEquals("haffner roma", SearchText.queryPattern("\u201EHäffner\u201C Roma"))

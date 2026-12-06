@@ -215,7 +215,7 @@ class CatalogDaoTest {
 
     @Test
     fun quotedQueriesAndFiltersFindTheirWordsOffline() = runBlocking {
-        // Pinakes #501: quotes ask the server for the exact spelling; offline they are dropped.
+        // Pinakora #501: quotes ask the server for the exact spelling; offline they are dropped.
         dao.upsertAll(
             listOf(
                 book(1, title = "Il barone rampante", author = "Italo Calvino", publisher = "Einaudi"),
