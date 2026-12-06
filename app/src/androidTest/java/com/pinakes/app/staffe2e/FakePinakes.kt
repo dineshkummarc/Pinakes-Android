@@ -16,7 +16,7 @@ import java.util.concurrent.CopyOnWriteArrayList
  * Routes are keyed `"METHOD /path"` with the path relative to `/api/v1/` and without the
  * query string, e.g. `"GET staff/lookups"`.
  */
-class FakePinakes {
+class FakePinakora {
     val server = MockWebServer()
     private val routes = ConcurrentHashMap<String, () -> MockResponse>()
     val requests = CopyOnWriteArrayList<RecordedRequest>()

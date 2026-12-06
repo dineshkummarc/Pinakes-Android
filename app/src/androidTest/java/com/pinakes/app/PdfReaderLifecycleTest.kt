@@ -23,7 +23,7 @@ class PdfReaderLifecycleTest {
         val pdf = PdfDocument()
         try {
             val page = pdf.startPage(PdfDocument.PageInfo.Builder(200, 300, 1).create())
-            page.canvas.drawText("Pinakes PDF lifecycle", 10f, 30f, Paint().apply { textSize = 12f })
+            page.canvas.drawText("Pinakora PDF lifecycle", 10f, 30f, Paint().apply { textSize = 12f })
             pdf.finishPage(page)
             pdf.writeTo(sink)
         } finally { pdf.close() }
