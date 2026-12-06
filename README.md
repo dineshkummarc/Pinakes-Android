@@ -1,4 +1,4 @@
-# Pinakes Android
+# Pinakora Android
 
 Native Android client for a [Pinakes](https://github.com/dineshkummarc/Pinakes-Library)
 library instance. Browse the catalog, check real availability, borrow and reserve
@@ -15,13 +15,13 @@ server advertises their APIs. The five bottom navigation destinations are retain
 
 ## ⬇ Download
 
-**[Get the latest debug APK](https://github.com/dineshkummarc/Pinakes-Android/releases/latest)** from the Releases page (`pinakes-android-v<version>-debug.apk`), then install it on your phone (enable *install from unknown sources*) or `adb install -r <file>.apk`. Point it at your Pinakes instance URL on first launch.
+**[Get the latest debug APK](https://github.com/dineshkummarc/Pinakes-Android/releases/latest)** from the Releases page (`pinakes-android-v<version>-debug.apk`), then install it on your phone (enable *install from unknown sources*) or `adb install -r <file>.apk`. Point it at your Pinakora instance URL on first launch.
 
 > These are **debug-signed** builds for direct sideloading, not Play Store releases. Each release bumps `versionCode`, so a newer APK installs over the previous one in place.
 
 ## What's New in v1.14.0
 
-Pinakes Android 1.14.0 follows Pinakes 0.9.4 (Mobile API 1.12.0). A loan ready for pickup shows the last day to collect it, the same day the loan desk shows, moved past the branch closures by the server. The offline cache keeps the server calendar of every loan, so a loan opened without a connection shows the same dates and state as online. On older servers the row keeps showing the return day, as in 1.13.0.
+Pinakes Android 1.14.0 follows Pinakora 0.9.4 (Mobile API 1.12.0). A loan ready for pickup shows the last day to collect it, the same day the loan desk shows, moved past the branch closures by the server. The offline cache keeps the server calendar of every loan, so a loan opened without a connection shows the same dates and state as online. On older servers the row keeps showing the return day, as in 1.13.0.
 
 ## What's New
 
@@ -29,27 +29,27 @@ The complete history is on the [Releases page](https://github.com/dineshkummarc/
 
 ### v1.13.0
 
-Follows Pinakes 0.9.2 (Mobile API 1.11.0). In the staff area the visitor log checks in a member without the card: *Find member* opens the same member search as the loan desk. The button appears only when the server announces `staff_attendance_member_pick` in `/health`.
+Follows Pinakora 0.9.2 (Mobile API 1.11.0). In the staff area the visitor log checks in a member without the card: *Find member* opens the same member search as the loan desk. The button appears only when the server announces `staff_attendance_member_pick` in `/health`.
 
 ### v1.12.0
 
-Follows Pinakes 0.9.0 and 0.9.1 (Mobile API 1.10.0). Reader and staff loans show the usable return day the server computes from the branch closures calendar, and lateness follows the server in the library timezone, so a loan due on a closed day is no longer shown as late. Library settings → Loans gains the closures calendar section with the same-day handover switch.
+Follows Pinakora 0.9.0 and 0.9.1 (Mobile API 1.10.0). Reader and staff loans show the usable return day the server computes from the branch closures calendar, and lateness follows the server in the library timezone, so a loan due on a closed day is no longer shown as late. Library settings → Loans gains the closures calendar section with the same-day handover switch.
 
 ## What it is
 
-A single self-contained app any Pinakes library can hand to its members. On first
+A single self-contained app any Pinakora library can hand to its members. On first
 launch you enter your library's web address; the app discovers the instance
 through its public `/api/v1/health` endpoint, you sign in with your library
 account, and from then on everything talks to that instance's REST API over a
 bearer token stored in `EncryptedSharedPreferences`.
 
-The app is server-agnostic: it works against any Pinakes instance that has the
+The app is server-agnostic: it works against any Pinakora instance that has the
 Mobile API enabled, and it adapts to that instance's settings (language,
 catalogue-only mode, push availability).
 
 ## 2026 interface
 
-The Android interface follows the public Pinakes 2026 restyle: shared theme tokens, Geist for controls, Fraunces for titles, fitted book artwork and a quiet warm background. `ThemePalette` accepts library colours and hero/card styles; Classic / Covers are the built-in defaults until the Mobile API exposes theme settings. Existing circulation, account and plugin flows remain available. See [DESIGN.md](DESIGN.md) for the component contract and API limitations.
+The Android interface follows the public Pinakora 2026 restyle: shared theme tokens, Geist for controls, Fraunces for titles, fitted book artwork and a quiet warm background. `ThemePalette` accepts library colours and hero/card styles; Classic / Covers are the built-in defaults until the Mobile API exposes theme settings. Existing circulation, account and plugin flows remain available. See [DESIGN.md](DESIGN.md) for the component contract and API limitations.
 
 ## Screenshots
 
@@ -211,7 +211,7 @@ AVD; use a fresh development AVD without deleting needed user data. This is a
 development-emulator mitigation;
 device ANRs still require their own [trace diagnosis](https://developer.android.com/topic/performance/anrs/diagnose-and-fix-anrs).
 
-## Point it at a Pinakes instance
+## Point it at a Pinakora instance
 
 On first launch the app asks for the instance URL.
 
@@ -249,7 +249,7 @@ and proposing a title open the corresponding web page.
 Translations live in `i18n/{en,it,fr,de}.json` (one flat key/value map per
 language; English is the source). A Gradle task generates the Android
 `res/values*/strings.xml` from those JSON files at build time, so the editable
-source stays in JSON and can be kept in sync with the Pinakes web locales. The
+source stays in JSON and can be kept in sync with the Pinakora web locales. The
 generated `strings.xml` files are git-ignored.
 
 The app follows the device locale by default and offers an in-app language switcher
