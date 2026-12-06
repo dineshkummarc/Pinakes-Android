@@ -6,7 +6,7 @@ _Audit date: 2026-06-19. Reviewed against the live Google Play target-API policy
 ## 1. Structural correctness vs Pinakes — ✅ PASS
 
 The app is built against the **Pinakes Mobile API** (`/api/v1`), a bundled
-plugin of the Pinakes ILS (`fabiodalez-dev/biblioteca`). The contract snapshot
+plugin of the Pinakes ILS (`dineshkummarc/Pinakes-Library`). The contract snapshot
 lives in `_contract/` (`openapi.json` v0.7.20.2, `MOBILE_API_SPEC.md`,
 `health-sample.json`, `endpoint-manifest.spec.js`).
 
