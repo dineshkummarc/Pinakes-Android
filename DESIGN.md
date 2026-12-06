@@ -1,6 +1,6 @@
-# Pinakes Android — Design system (2026)
+# Pinakora Android — Design system (2026)
 
-This replaces the previous design system. It ports to the app the 2026 restyle of the Pinakes web frontend (branch `design/restyling-2026` of `fabiodalez-dev/Pinakes`). The web is the reference: when this file and the web disagree, look at the web. Source files on the web side:
+This replaces the previous design system. It ports to the app the 2026 restyle of the Pinakora web frontend (branch `design/restyling-2026` of `fabiodalez-dev/Pinakes`). The web is the reference: when this file and the web disagree, look at the web. Source files on the web side:
 
 - `public/assets/pinakes-2026.css`: every token and component below, as CSS
 - `public/assets/pinakes-2026.js`: cover-tone sampling, wishlist hearts, grid/list toggle
@@ -12,7 +12,7 @@ This replaces the previous design system. It ports to the app the 2026 restyle o
 Two rules sit above everything else:
 
 1. **Change the form, never remove an element.** Every badge, icon, label, button and text the app shows today stays. A restyle that drops the media-type icon, the "wanted by the library" badge, a share target or a plugin button is wrong, even when the mockup does not show it. Restyle it in this language instead.
-2. **The library's theme drives the colour.** Pinakes installs choose a theme in the admin (`/admin/themes`: Classic, Ocean Blue, Forest Green, Sunset Orange, Navy, Minimal, Coral, …). Nothing below hardcodes magenta: magenta is only the default theme. See *Theming*.
+2. **The library's theme drives the colour.** Pinakora installs choose a theme in the admin (`/admin/themes`: Classic, Ocean Blue, Forest Green, Sunset Orange, Navy, Minimal, Coral, …). Nothing below hardcodes magenta: magenta is only the default theme. See *Theming*.
 
 ## What changed from the previous design system
 
@@ -60,7 +60,7 @@ The other themes, for testing (primary · button · secondary · button_text):
 
 **Contrast:** the current web uses `ThemeColorizer::readableSurface()` and readable accent tokens. Preserve each theme's hue and the `button` / `buttonText` pairing, moving the surface or accent text only as far as needed for 4.5:1. The Android palette applies the same rule in sRGB; raw `primary` remains the source for washes, rules and cover tints. This supersedes the earlier instruction to retain inaccessible light-button/white-text pairs.
 
-**Where the app gets the theme:** the Mobile API plugin does not expose it today (`storage/plugins/mobile-api`, no theme endpoint). Until it does, ship Classic as the built-in palette, and build the colour scheme from a `ThemePalette(primary, secondary, button, buttonText)` data class so a server palette can be plugged in later. Adding the endpoint is a server change in the Pinakes repo: ask Fabio before doing it.
+**Where the app gets the theme:** the Mobile API plugin does not expose it today (`storage/plugins/mobile-api`, no theme endpoint). Until it does, ship Classic as the built-in palette, and build the colour scheme from a `ThemePalette(primary, secondary, button, buttonText)` data class so a server palette can be plugged in later. Adding the endpoint is a server change in the Pinakora repo: ask Fabio before doing it.
 
 ### Neutrals (fixed, not themed)
 
