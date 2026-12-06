@@ -11,7 +11,7 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 /**
- * The Pinakes 0.9.0 patron tools (Mobile API 1.10.0) against bodies captured from a real
+ * The Pinakora 0.9.0 patron tools (Mobile API 1.10.0) against bodies captured from a real
  * 0.9.0-rc.1 server (fixtures `s090_patrons_*`): the patron section and the ledger, the return
  * with a waived late fine, the visitor log desk and the patron CSV import.
  */

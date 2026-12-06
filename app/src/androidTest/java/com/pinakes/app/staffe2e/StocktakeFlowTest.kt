@@ -15,7 +15,7 @@ import org.junit.Before
 import org.junit.Test
 
 /**
- * Hub → Stocktake and Statistics, against bodies captured from a Pinakes 0.9.0 server (Mobile
+ * Hub → Stocktake and Statistics, against bodies captured from a Pinakora 0.9.0 server (Mobile
  * API 1.10.0): open a session, record a typed code with the current shelf and an
  * Idempotency-Key, see the answer and the polled counters, create a session, close it, a
  * refused mark-lost close that keeps the staff role, and the statistics' fines CSV.

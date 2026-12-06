@@ -12,7 +12,7 @@ import org.junit.Test
 
 /**
  * Hub → Library: settings (modules, loans), patron types, rules matrix and closures calendar,
- * against bodies captured from a Pinakes 0.9.0 server (Mobile API 1.10.0).
+ * against bodies captured from a Pinakora 0.9.0 server (Mobile API 1.10.0).
  */
 class LibrarySettingsFlowTest : AppFlowTest() {
 

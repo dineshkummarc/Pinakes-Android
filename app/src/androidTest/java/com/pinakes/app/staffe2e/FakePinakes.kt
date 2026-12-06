@@ -9,7 +9,7 @@ import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.CopyOnWriteArrayList
 
 /**
- * A fake Pinakes Mobile API on the device's loopback: every route answers a JSON fixture from
+ * A fake Pinakora Mobile API on the device's loopback: every route answers a JSON fixture from
  * `androidTest/assets/fixtures`, unknown routes answer the API's 404 envelope, and every
  * request is recorded so a test can assert what the app actually sent.
  *

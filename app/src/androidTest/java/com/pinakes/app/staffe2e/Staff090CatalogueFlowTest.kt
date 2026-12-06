@@ -14,7 +14,7 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 /**
- * Pinakes 0.9.0 cataloguing from the staff hub: suppliers, the book form's supplier and RDA
+ * Pinakora 0.9.0 cataloguing from the staff hub: suppliers, the book form's supplier and RDA
  * fields, MARC import and export, copy cataloguing. The fixtures `staff090_catalogue_*` are
  * bodies the slot server answered (Mobile API 1.10.0).
  */
